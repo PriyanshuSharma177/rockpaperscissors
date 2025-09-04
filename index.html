@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors Lizard Spock</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="title">
+        <h1>ROCK</h1>
+        <h1>PAPER</h1>
+        <h1>SCISSORS</h1>
+        <h1>LIZARD</h1>
+        <h1>SPOCK</h1>
+      </div>
+      <div class="score-board">
+        <p>SCORE</p>
+        <span id="score">12</span>
+      </div>
+    </div>
+
+    <div class="game">
+      <div class="pentagon">
+        <div class="choice-container paper-container">
+          <div class="choice paper" data-choice="paper">
+            <div class="inner">
+              <img src="images/icon-paper.svg" alt="Paper" />
+            </div>
+          </div>
+        </div>
+        <div class="choice-container scissors-container">
+          <div class="choice scissors" data-choice="scissors">
+            <div class="inner">
+              <img src="images/icon-scissors.svg" alt="Scissors" />
+            </div>
+          </div>
+        </div>
+        <div class="choice-container rock-container">
+          <div class="choice rock" data-choice="rock">
+            <div class="inner">
+              <img src="images/icon-rock.svg" alt="Rock" />
+            </div>
+          </div>
+        </div>
+        <div class="choice-container lizard-container">
+          <div class="choice lizard" data-choice="lizard">
+            <div class="inner">
+              <img src="images/icon-lizard.svg" alt="Lizard" />
+            </div>
+          </div>
+        </div>
+        <div class="choice-container spock-container">
+          <div class="choice spock" data-choice="spock">
+            <div class="inner">
+              <img src="images/icon-spock.svg" alt="Spock" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="result-container hidden">
+      <div class="picks-container">
+        <div class="player-pick">
+          <h3>YOU PICKED</h3>
+          <div class="choice large" id="player-choice"></div>
+        </div>
+        
+        <div class="outcome">
+          <h2 id="result-text"></h2>
+          <button id="play-again">PLAY AGAIN</button>
+        </div>
+        
+        <div class="computer-pick">
+          <h3>THE HOUSE PICKED</h3>
+          <div class="choice large" id="computer-choice"></div>
+        </div>
+      </div>
+    </div>
+
+    <button class="rules-btn">RULES</button>
+
+    <div class="modal hidden" id="rules-modal">
+      <div class="modal-content">
+        <h2>RULES</h2>
+        <img src="images/image-rules-bonus.svg" alt="Game Rules" />
+        <button id="close-modal">&times;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
